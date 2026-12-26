@@ -1,0 +1,9 @@
+
+myenv/
+__pycache__/
+*.py[cod]
+tempCodeRunnerFile.py
+.env
+frontend/
+examples/
+docs/
